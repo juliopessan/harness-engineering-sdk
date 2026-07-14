@@ -1,0 +1,15 @@
+case_type: data_migration
+pipeline:
+  phases: [discover, map, generate, validate, reconcile, release]
+generation:
+  require_deterministic_schema: true
+  require_code_review: true
+validation:
+  unit_tests: true
+  source_target_reconciliation: true
+  row_count_checks: true
+  business_rule_checks: true
+release:
+  dry_run_required: true
+  rollback_required: true
+

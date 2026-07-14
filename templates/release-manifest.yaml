@@ -1,0 +1,25 @@
+release:
+  case: "replace-me"
+  version: "0.1.0"
+  commit: "replace-me"
+  environment: "staging"
+components:
+  sdk_version: "0.1.0"
+  model_deployment: "replace-me"
+  prompt_version: "replace-me"
+  policy_version: "replace-me"
+  schema_version: "replace-me"
+  retrieval_index_version: null
+evaluation:
+  dataset_version: "replace-me"
+  report_uri: "replace-me"
+  passed: false
+operations:
+  runbook: "runbooks/production.md"
+  rollback_version: "replace-me"
+approvals:
+  product: null
+  engineering: null
+  security_privacy: null
+  operations: null
+

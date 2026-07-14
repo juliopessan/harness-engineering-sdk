@@ -1,0 +1,14 @@
+case_type: rag_document
+retrieval:
+  top_k: 8
+  require_source_acl: true
+  require_citations: true
+generation:
+  abstain_without_evidence: true
+validation:
+  schema_required: true
+  groundedness_gate: true
+human_escalation:
+  on_conflicting_sources: true
+  on_missing_required_fields: true
+

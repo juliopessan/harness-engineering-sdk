@@ -1,0 +1,16 @@
+case_type: agent
+runtime:
+  max_steps: 8
+  timeout_seconds: 60
+  retry_budget: 2
+tools:
+  default_policy: deny
+  allow: []
+memory:
+  mode: bounded
+  max_turns: 8
+human_escalation:
+  on_policy_denial: true
+  on_exhausted_retries: true
+  on_low_confidence: true
+
